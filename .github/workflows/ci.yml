@@ -19,3 +19,4 @@ jobs:
 
       - name: Confirm build works
         run: echo "Build passed — pipeline is live"
+      - name: This will fail run: thiscommanddoesnotexist
