@@ -1,1 +1,16 @@
-name: CI Pipeline  on: push: branches: [main] pull_request: branches: [main] jobs: build: runs-on: ubuntu-latest steps: - name: Checkout code uses: actions/checkout@v4 - name: Show system info run: uname -a - name: Confirm build works run: echo "Build passed — pipeline is live"
+name: CI Pipeline 
+on:
+push: 
+branches: [main] 
+pull_request:
+branches: [main] 
+jobs: 
+build:
+runs-on: ubuntu-latest 
+steps: 
+- name: Checkout code 
+uses: actions/checkout@v4 
+- name: Show system info 
+run: uname -a 
+- name: Confirm build works 
+run: echo "Build passed — pipeline is live"
